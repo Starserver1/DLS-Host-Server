@@ -3,7 +3,7 @@ plugins { alias(libs.plugins.android.library) }
 
 android {
   namespace = "com.termux.emulator"
-  compileSdk { version = release(37) { minorApiLevel = 0 } }
+  compileSdk { version = release(36) { minorApiLevel = 0 } }
 
   defaultConfig {
     minSdk = 24
