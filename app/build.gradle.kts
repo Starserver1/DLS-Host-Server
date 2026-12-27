@@ -8,16 +8,22 @@ plugins {
   alias(libs.plugins.google.services)
 }
 
+// کلید امضای ثابت: از متغیرهای محیطی یا فایل keystore.properties (خارج از گیت) خوانده می‌شود.
+val keystoreProps = java.util.Properties().apply {
+  val f = rootProject.file("keystore.properties")
+  if (f.exists()) f.inputStream().use { load(it) }
+}
+
 android {
-  namespace = "com.DLS.Host.ir"
+  namespace = "com.example"
   compileSdk { version = release(36) { minorApiLevel = 0 } }
 
   defaultConfig {
     applicationId = "com.DLS.Host.ir"
     minSdk = 24
     targetSdk = 28 // برای اجرای برنامه‌های لینوکس داخلی (proot) لازم است
-    versionCode = 4
-    versionName = "4"
+    versionCode = 5
+    versionName = "4.3.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
@@ -26,11 +32,13 @@ android {
   // and updating Android apps in AI Studio.
   signingConfigs {
     create("release") {
-      val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
+      val keystorePath = System.getenv("KEYSTORE_PATH")
+        ?: keystoreProps.getProperty("storeFile")?.let { "${rootDir}/$it" }
+        ?: "${rootDir}/my-upload-key.jks"
       storeFile = file(keystorePath)
-      storePassword = System.getenv("STORE_PASSWORD")
-      keyAlias = "upload"
-      keyPassword = System.getenv("KEY_PASSWORD")
+      storePassword = System.getenv("STORE_PASSWORD") ?: keystoreProps.getProperty("storePassword")
+      keyAlias = keystoreProps.getProperty("keyAlias") ?: "upload"
+      keyPassword = System.getenv("KEY_PASSWORD") ?: keystoreProps.getProperty("keyPassword")
     }
     create("debugConfig") {
       storeFile = file("${rootDir}/debug.keystore")

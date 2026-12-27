@@ -25,6 +25,9 @@ jobs:
         with:
           packages: platform-tools platforms;android-36 build-tools;35.0.0
 
+      - name: Run unit tests
+        run: ./gradlew --no-daemon testDebugUnitTest
+
       - name: Build debug APK
         run: |
           chmod +x gradlew
@@ -33,5 +36,5 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: DLS-Host-v4-com.DLS.Host.ir
+          name: DLS-Host-v4.3.0-com.DLS.Host.ir
           path: app/build/outputs/apk/debug/app-debug.apk
