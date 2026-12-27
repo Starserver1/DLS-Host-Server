@@ -1,0 +1,6 @@
+{
+  "name": "DLS Host",
+  "description": "مدیریت سرور وب محلی شبیه WAMP با پشتیبانی از پروژه‌های وب، مفسر سبک PHP، دیتابیس SQLite، phpMyAdmin تحت وب، مدیریت فایل، لاگ زنده و ترمینال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

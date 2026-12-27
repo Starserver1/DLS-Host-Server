@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- حلقه‌ی مداری بیرونی -->
+    <path
+        android:pathData="M54,54m-34,0a34,34 0 1,0 68,0a34,34 0 1,0 -68,0"
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.85" />
+    <!-- کره‌ی شیشه‌ای اصلی -->
+    <path android:pathData="M54,54m-26,0a26,26 0 1,0 52,0a26,26 0 1,0 -52,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="46"
+                android:centerY="40"
+                android:gradientRadius="40"
+                android:startColor="#7DD3FC"
+                android:centerColor="#3B3B98"
+                android:endColor="#1E1B4B" />
+        </aapt:attr>
+    </path>
+    <!-- برق‌زدگی و بازتاب روی شیشه -->
+    <path
+        android:pathData="M34,42a22,22 0 0 1 14,-14"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.45" />
+    <!-- سه ردیف سرور (نماد هسته‌ی وب‌سرور) -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.96"
+        android:pathData="M42,42h24a2,2 0 0 1 2,2v1a2,2 0 0 1 -2,2h-24a2,2 0 0 1 -2,-2v-1a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.96"
+        android:pathData="M42,51h24a2,2 0 0 1 2,2v1a2,2 0 0 1 -2,2h-24a2,2 0 0 1 -2,-2v-1a2,2 0 0 1 2,-2z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.96"
+        android:pathData="M42,60h24a2,2 0 0 1 2,2v1a2,2 0 0 1 -2,2h-24a2,2 0 0 1 -2,-2v-1a2,2 0 0 1 2,-2z" />
+    <!-- چراغ‌های وضعیت -->
+    <path android:fillColor="#0EA5E9"
+        android:pathData="M62,44.5m-1.2,0a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0" />
+    <path android:fillColor="#0EA5E9"
+        android:pathData="M62,53.5m-1.2,0a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0" />
+    <path android:fillColor="#22C55E"
+        android:pathData="M62,62.5m-1.2,0a1.2,1.2 0 1,0 2.4,0a1.2,1.2 0 1,0 -2.4,0" />
+</vector>

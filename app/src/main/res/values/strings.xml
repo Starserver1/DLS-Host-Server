@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">DLS Host</string>
+    <string name="admin_messages_channel_name">پیام‌های مدیر</string>
+    <string name="header_title">DLS Host</string>
+    <string name="status_running">فعال</string>
+    <string name="status_stopped">متوقف</string>
+    <string name="status_starting">در حال راه‌اندازی</string>
+    <string name="server_status_title">وضعیت سرور</string>
+    <string name="open_in_browser">باز کردن در مرورگر</string>
+    <string name="restart_server">ری‌استارت سرور</string>
+    <string name="system_services">سرویس‌های سیستم</string>
+    <string name="web_root_label">مسیر وب (Web Root)</string>
+    <string name="manage_files">مدیریت فایل‌ها</string>
+    <string name="manage_database">مدیریت پایگاه داده</string>
+    <string name="server_logs">لاگ‌های سرور</string>
+    <string name="advanced_settings">تنظیمات پیشرفته</string>
+    <string name="terminal">ترمینال</string>
+    <string name="nav_dashboard">داشبورد</string>
+    <string name="nav_files">فایل‌ها</string>
+    <string name="nav_database">دیتابیس</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="copy_url_desc">کپی آدرس سرور</string>
+    <string name="toggle_server_desc">روشن یا خاموش کردن سرور</string>
+    <string name="widget_status_default">STOPPED • :8080</string>
+    <string name="widget_toggle_on">ON</string>
+</resources>
