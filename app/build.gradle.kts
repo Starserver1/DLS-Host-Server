@@ -1,3 +1,4 @@
+import java.util.Properties
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
 
 plugins {
@@ -9,7 +10,7 @@ plugins {
 }
 
 // کلید امضای ثابت: از متغیرهای محیطی یا فایل keystore.properties (خارج از گیت) خوانده می‌شود.
-val keystoreProps = java.util.Properties().apply {
+val keystoreProps = Properties().apply {
   val f = rootProject.file("keystore.properties")
   if (f.exists()) f.inputStream().use { load(it) }
 }
